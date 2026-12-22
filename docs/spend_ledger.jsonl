@@ -1239,3 +1239,7 @@
 {"ts": "2026-10-26T15:45:24Z", "model": "bytedance/seedance-2.5", "tag": "ws_xuanfeng_t83", "job": "mergemain/ws_xuanfeng_t83-a4308b7fdc", "event": "result", "ok": true, "est_usd": 1.6184, "where": "cloud"}
 {"ts": "2026-10-26T15:46:14Z", "model": "bytedance/seedance-2.5", "tag": "ws_xuanfeng_t84", "job": "mergemain/ws_xuanfeng_t84-6c14b082eb", "event": "result", "ok": true, "est_usd": 1.6184, "where": "cloud"}
 {"ts": "2026-10-26T15:49:10Z", "model": "bytedance/seedance-2.5", "tag": "ws_xuanfeng_t82", "job": "mergemain/ws_xuanfeng_t82-41013e1e24", "event": "result", "ok": true, "est_usd": 1.6184, "where": "cloud"}
+{"ts": "2026-12-22T23:28:15Z", "model": "google/nano-banana-pro", "tag": "violin_mocap_still_C", "job": "mergemain/violin_mocap_still_C-e311661b36", "event": "submit", "ok": null, "est_usd": 0.1344, "where": "cloud"}
+{"ts": "2026-12-22T23:28:16Z", "model": "google/nano-banana-pro", "tag": "violin_mocap_still_B", "job": "mergemain/violin_mocap_still_B-e2d51f2e9f", "event": "submit", "ok": null, "est_usd": 0.1344, "where": "cloud"}
+{"ts": "2026-12-22T23:31:11Z", "model": "google/nano-banana-pro", "tag": "violin_mocap_still_B", "job": "mergemain/violin_mocap_still_B-e2d51f2e9f", "event": "result", "ok": true, "est_usd": 0.1344, "where": "cloud"}
+{"ts": "2026-12-22T23:31:52Z", "model": "google/nano-banana-pro", "tag": "violin_mocap_still_C", "job": "mergemain/violin_mocap_still_C-e311661b36", "event": "result", "ok": true, "est_usd": 0.1344, "where": "cloud"}
