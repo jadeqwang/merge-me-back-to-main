@@ -31,5 +31,5 @@ To restyle for the film, redraw `start_upbow.jpg` in the target style with the s
 ## Credit (required)
 Violin motion reference: Jeffrey Emanuel (@doodlestein), FrankenSim, frankensim.org/violin
 
-Used with his permission, given to Jade for Claude to work with his violin model for this music video. FrankenSim's licence has an
+Used with his permission, given to Jade for Claude to work with his models (instruments, not only the violin) for this music video. FrankenSim's licence has an
 OpenAI/Anthropic rider, so ask him again before any other use, do not send his material to OpenAI models, and do not commit his raw footage, code or data here.
