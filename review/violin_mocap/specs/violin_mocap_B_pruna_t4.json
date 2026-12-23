@@ -1,0 +1,18 @@
+{
+ "model": "pruna/p-video-animate",
+ "tag": "violin_mocap_B_pruna_t4",
+ "notes": "motion ref: FrankenSim violin (Jeffrey Emanuel), stroke_B_pad2",
+ "est_usd": 0.15,
+ "input": {
+  "video": "file:media/violin/stroke_B_pad2.mp4",
+  "image": "file:media/violin/start_B2.jpg",
+  "turbo": false,
+  "resolution": "720p",
+  "save_audio": false,
+  "ignore_audio": true,
+  "target_fps": "24",
+  "seed": 11,
+  "disable_safety_checker": false,
+  "instruction_prompt": "She draws one slow, continuous up-bow on the violin with her eyes closed. Keep the flat cel-shaded drawing, her face, hair and outfit, and the plain light background unchanged. Hair stays behind the shoulders."
+ }
+}
