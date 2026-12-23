@@ -1,6 +1,7 @@
 # Model Jade playing the violin (motion from FrankenSim)
 
-For whichever Claude is working on the current film (`fable/merge`). Not wired into any cut yet; Jade has not reviewed the bowing yet.
+For whichever Claude is working on the current film (`fable/merge`). **Jade approved the bowing ("Bowing looks right"): keep the motion as is when restyling.** Not wired into any cut yet; show her
+the placement before changing the film.
 
 | file | what |
 |---|---|
